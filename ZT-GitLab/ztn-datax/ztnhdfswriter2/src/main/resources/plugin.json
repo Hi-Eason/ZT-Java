@@ -1,0 +1,6 @@
+{
+    "name": "ztnhdfswriter",
+    "class": "com.ztn.datax.plugin.writer.ztnhdfswriter.ZtnHdfsWriter",
+    "description": "useScene: prod. mechanism: via FileSystem connect HDFS write data concurrent.",
+    "developer": "alibaba"
+}

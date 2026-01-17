@@ -1,0 +1,119 @@
+# ============================================
+# Python 相关
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# ============================================
+# IDE 和编辑器
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ============================================
+# 配置文件（包含敏感信息）
+# ============================================
+*.env
+.env.local
+.env.*.local
+*.conf
+config.ini
+config_local.py
+*.local.py
+*_config.py
+*_config_backup.py
+
+# 数据库配置文件
+database_config.py
+db_config.py
+
+# ============================================
+# 系统文件
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ============================================
+# 日志和临时文件
+# ============================================
+*.log
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+/tmp/
+/temp/
+/test_dwd_lbu_fsp_jixi/
+
+# ============================================
+# 特定项目文件
+# ============================================
+# SQL 输出目录
+test_dwd_lbu_fsp_jixi/
+*.sql.out
+
+# HDFS 临时文件
+/tmp/
+
+# ============================================
+# 密钥和证书
+# ============================================
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+*.crt
+*.cer
+
+# ============================================
+# 数据文件（如果不想提交）
+# ============================================
+*.csv
+*.xlsx
+*.xls
+*.db
+*.sqlite
+*.sqlite3
